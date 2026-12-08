@@ -1,0 +1,16 @@
+TERMINAL 1 (System 1):
+./uis sys_b 9090
+Destination port or (0 to quit): 8080  
+Message: Hello 8080, 9090 is here.
+Destination port or (0 to quit): From port 52567: Hello 9090.
+
+
+TERMINAL 2 (System 2):
+./uis sys_a 8080
+Destination port or (0 to quit): From port 37781: Hello 8080, 9090 is here.
+9090
+Message: Hello 9090.
+Destination port or (0 to quit): 
+
+
+There can be many terminals.
